@@ -1708,5 +1708,11 @@
         "url": "https://www.amazon.com/Never-Split-Difference-audiobook/dp/B01COR1GM2/",
         "reason": "A book that helps with high-stakes negotiations - whether in the boardroom or at home.",
         "cat": "book"
+    },
+    {
+        "title": "What Do Companies Check About You Before an Interview? Check Your Digital Footprint Score",
+        "url": "https://www.marian.coach/blog/digital-footprint-check/",
+        "reason": "A free check that scores what recruiters, hiring managers and AI screening find about a developer or engineering manager in public, with a fix plan.",
+        "cat": "article"
     }
 ]
