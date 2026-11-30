@@ -1290,6 +1290,12 @@
         "cat": "courses"
     },
     {
+        "title": "Aethel",
+        "url": "https://aethel.pro/practice",
+        "reason": "Free interview practice for software engineers by role and level, with an instant check on each answer that quotes your own words and optional AI feedback. No account needed.",
+        "cat": "courses"
+    },
+    {
         "title": "Range: Why Generalists Triumph in a Specialized World",
         "url": "https://www.amazon.com/Range-Generalists-Triumph-Specialized-World/dp/0735214484?&_encoding=UTF8&tag=frontendhappy-20&linkCode=ur2&linkId=6fdef16ea2e6c0827b59305b22a9d1da&camp=1789&creative=9325",
         "reason": "An interesting read that provides a lot of great insights into specialists and generalists and how think about them when building teams.",
