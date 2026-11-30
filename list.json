@@ -1726,5 +1726,11 @@
         "url": "https://www.marian.coach/blog/digital-footprint-check/",
         "reason": "A free check that scores what recruiters, hiring managers and AI screening find about a developer or engineering manager in public, with a fix plan.",
         "cat": "article"
+    },
+    {
+        "title": "Compare hiring timelines for a remote engineering role",
+        "url": "https://workinvirtual-research.hashnode.dev/compare-hiring-timelines-for-a-remote-engineering-role",
+        "reason": "A worked Python example for separating vacancy impact, interviewer time, and one-time fees across hiring timelines.",
+        "cat": "article"
     }
 ]

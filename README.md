@@ -305,6 +305,7 @@ This repository contains a comprehensive collection of articles, books, podcasts
  * [Paradox of Resourcing](https://www.linkedin.com/pulse/paradox-resourcing-lisa-burgess-bnqbc/) - A short article on the paradox between being over resourced and under resourced.
  * [Pointer](https://www.pointer.io/) - Handpicked articles from 100+ sources. Summarized into a 5-minute read.
  * [What Do Companies Check About You Before an Interview? Check Your Digital Footprint Score](https://www.marian.coach/blog/digital-footprint-check/) - A free check that scores what recruiters, hiring managers and AI screening find about a developer or engineering manager in public, with a fix plan.
+ * [Compare hiring timelines for a remote engineering role](https://workinvirtual-research.hashnode.dev/compare-hiring-timelines-for-a-remote-engineering-role) - A worked Python example for separating vacancy impact, interviewer time, and one-time fees across hiring timelines.
 
 ## Newsletters
  * [Software Lead Weekly](http://softwareleadweekly.com/)
