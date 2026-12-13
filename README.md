@@ -321,6 +321,7 @@ This repository contains a comprehensive collection of articles, books, podcasts
  * [Zumvie Slack Community](https://www.zumvie.com/slack-community/?utm_source=github&utm_medium=repository&utm_campaign=slack_community&utm_content=join_link) - Created by Zumvie, This Slack community is for Engineering Managers to connect and learn from one another-With AMA's, Lean coffees, etc.
  * [alphalist Community | Network for Technical Leaders](https://alphalist.com/?utm_source=github&utm_medium=Referral&utm_campaign=outreach&utm_content=community) - A community where technical leaders (e.g. engineering managers, CTOs etc.)  share ideas and advice on an active Slack group and at events.  Ideal for those with a tech product (e.g. They discourage CTO consultants, recruiters, and agencies from joining). 
  * [Engineering Leaders Community (ELC)](https://www.engineeringleaders.io/) - In-person community for engineering leaders in Central Europe. Monthly meetups in Prague, Brno, Bratislava and Krakow, plus an annual conference.
+ * [ELC Conference (Prague, 22 April 2027)](https://www.elc-conference.io/?utm_source=engineer-manager&utm_medium=listing&utm_campaign=elcc27-listings) - One-day in-person conference in Prague for CTOs, VPs of Engineering and engineering managers. Main-stage talks, hands-on workshops and 1:1 mentoring.
 
 ## Contributing 
 1. Fork it
