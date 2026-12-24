@@ -321,6 +321,7 @@ This repository contains a comprehensive collection of articles, books, podcasts
  * [Zumvie Slack Community](https://www.zumvie.com/slack-community/?utm_source=github&utm_medium=repository&utm_campaign=slack_community&utm_content=join_link) - Created by Zumvie, This Slack community is for Engineering Managers to connect and learn from one another-With AMA's, Lean coffees, etc.
  * [alphalist Community | Network for Technical Leaders](https://alphalist.com/?utm_source=github&utm_medium=Referral&utm_campaign=outreach&utm_content=community) - A community where technical leaders (e.g. engineering managers, CTOs etc.)  share ideas and advice on an active Slack group and at events.  Ideal for those with a tech product (e.g. They discourage CTO consultants, recruiters, and agencies from joining). 
  * [Engineering Leaders Community (ELC)](https://www.engineeringleaders.io/) - In-person community for engineering leaders in Central Europe. Monthly meetups in Prague, Brno, Bratislava and Krakow, plus an annual conference.
+* [Why Open Source Wins in the AI Agent Era](https://blog.lynxflow.co/en/posts/why-open-source-wins-in-ai-agent-era/) - Technical and architectural trade-offs for engineering teams adopting open-source agent infrastructure.
 
 ## Contributing 
 1. Fork it
