@@ -305,6 +305,7 @@ This repository contains a comprehensive collection of articles, books, podcasts
  * [Paradox of Resourcing](https://www.linkedin.com/pulse/paradox-resourcing-lisa-burgess-bnqbc/) - A short article on the paradox between being over resourced and under resourced.
  * [Pointer](https://www.pointer.io/) - Handpicked articles from 100+ sources. Summarized into a 5-minute read.
  * [What Do Companies Check About You Before an Interview? Check Your Digital Footprint Score](https://www.marian.coach/blog/digital-footprint-check/) - A free check that scores what recruiters, hiring managers and AI screening find about a developer or engineering manager in public, with a fix plan.
+ * [Why your team processes suck](https://depot.dev/blog/why-your-team-processes-suck) - How rituals like standups lose their point as a team grows, and how to work out whether to keep, change or drop one.
 
 ## Newsletters
  * [Software Lead Weekly](http://softwareleadweekly.com/)

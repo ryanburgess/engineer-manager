@@ -1726,5 +1726,11 @@
         "url": "https://www.marian.coach/blog/digital-footprint-check/",
         "reason": "A free check that scores what recruiters, hiring managers and AI screening find about a developer or engineering manager in public, with a fix plan.",
         "cat": "article"
+    },
+    {
+        "title": "Why your team processes suck",
+        "url": "https://depot.dev/blog/why-your-team-processes-suck",
+        "reason": "How rituals like standups lose their point as a team grows, and how to work out whether to keep, change or drop one.",
+        "cat": "article"
     }
 ]
